@@ -83,6 +83,8 @@ tests/
   expected/         Hand-written expected values for Sale
   vesting-expected/ Hand-written expected values for Vesting
 docs/           Specifications: requirements, architecture, use cases
+examples/
+  wallet-adapter/  React demo using the published web3.js v3 wallet adapter on Devnet
 ```
 
 ## Prerequisites
